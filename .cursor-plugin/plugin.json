@@ -1,0 +1,15 @@
+{
+  "name": "uqr.ai",
+  "version": "1.0.0",
+  "description": "Dynamic QR codes and short links — create, repoint, and read scan analytics via hosted MCP.",
+  "author": {
+    "name": "Uqr, LLC",
+    "email": "contact@uqr.ai"
+  },
+  "homepage": "https://uqr.ai",
+  "repository": "https://github.com/danyeldev/uqr-ai-mcp",
+  "keywords": ["qr", "qr-code", "short-link", "mcp", "analytics"],
+  "logo": "assets/logo.png",
+  "category": "integrations",
+  "mcpServers": "./mcp.json"
+}
